@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "phi-01",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果有一键消除一段痛苦记忆的按钮，应该按下去吗？",
+    "proStance": "应该按下：人有权从创伤中解脱，轻装走向未来",
+    "conStance": "不该按下：痛觉是人格的锚点，删掉痛苦也删掉了真实的自己",
+    "hook": "自由意志与自我认同的终极拷问",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-02",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果注定忘却，相遇是否依然有意义？",
+    "proStance": "依然有意义：此刻的共振与改变，本身就是存在过的证据",
+    "conStance": "意义大幅消解：失去记忆锚点的连接，终究只剩一场空欢喜",
+    "hook": "过程主义 vs 结果主义的浪漫交锋",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-03",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "当算法比你更懂你自己，这是人类的解放还是驯化？",
+    "proStance": "是解放：卸下盲目试错的成本，让人把精力留给更高阶的创造",
+    "conStance": "是驯化：被精准投喂的偏好，正在悄悄杀死自我生长的可能",
+    "hook": "算法时代的自由边界之战",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-04",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "痛苦的苏格拉底，还是快乐的猪，你更愿意做哪一个？",
+    "proStance": "做痛苦的苏格拉底：清醒地追问意义，才是人区别于动物的尊严",
+    "conStance": "做快乐的猪：如果人生的终点是幸福，何必用自苦证明高贵",
+    "hook": "千年功利主义与精神高贵的经典死磕",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-05",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果能提前看到自己人生的剧本，你会翻开吗？",
+    "proStance": "会翻开：知晓结局与风险，才能做出最不留遗憾的选择",
+    "conStance": "绝不翻开：把未知剧透殆尽，活着就只剩按部就班的服刑",
+    "hook": "确定性安全感 vs 未知生命力",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-06",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "如果 AI 伴侣能提供 100% 情绪价值，人类还需要真实恋爱吗？",
+    "proStance": "不再必需：零内耗且永远接住你的爱，本就是更高级的幸福",
+    "conStance": "依然必需：没有摩擦与失去风险的回应，只是昂贵的自我回音壁",
+    "hook": "完美算法撞上不完美的血肉真心",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-07",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "社会应该给每个人的“道德信用”公开打分吗？",
+    "proStance": "应该打分：让善意获得回报，让隐秘的作恶付出实打实的代价",
+    "conStance": "绝不该打分：当美德沦为刷分表演，社会就会变成人人自危的监狱",
+    "hook": "秩序效率 vs 人性自由的红线",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-08",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "正义迟到了，它还是正义吗？",
+    "proStance": "依然是正义：哪怕跨越漫长黑夜，真相与清算仍能守住人类底线",
+    "conStance": "已非正义：被毁掉的一生无法倒带，迟到的宣判只是体制的自我安慰",
+    "hook": "程序信念与个体血泪的正面碰撞",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-09",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果永生技术成熟且人人可及，人类应该接受永生吗？",
+    "proStance": "应该接受：打破寿命枷锁，文明与个体才能抵达前所未有的高度",
+    "conStance": "不该接受：正是死亡赋予了每一天紧迫感，无限时间会让一切失去重量",
+    "hook": "终极时间哲学：有限成就珍贵，还是无限成就伟大",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-10",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "人类应该用“数字复活”技术留住逝去的亲人吗？",
+    "proStance": "应该留住：科技给无法承受的告别留了一处温柔缓冲带",
+    "conStance": "不该留住：用冰冷数据模拟逝者，只会把活人永远困在虚假的过去里",
+    "hook": "情感慰藉 vs 学会告别的残酷课题",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-11",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "艺术作品的价值，应该和创作者的私德彻底切割吗？",
+    "proStance": "应该切割：好作品一旦诞生便属于公共文化，不应因人废言",
+    "conStance": "不应切割：消费劣迹艺人的作品，本质上是在为伤害者提供声望与红利",
+    "hook": "审美独立 vs 公共道德底线",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-12",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "为了绝大多数人的幸福，可以牺牲一个无辜者的利益吗？",
+    "proStance": "可以权衡：当灾难无可避免，保全大多数人是残酷但理性的担当",
+    "conStance": "绝不可以：一旦无辜者沦为可计算的筹码，每个人明天都可能成为代价",
+    "hook": "电车难题升级版：功利计算 vs 绝对权利",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-13",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "AI 创作的绘画与小说，配得上拥有“艺术品”的地位吗？",
+    "proStance": "配得上：艺术的终点是打动观者，而非验明创作者的生物基因",
+    "conStance": "不配：没有生命体验、阵痛与死亡意识的拼接，只是高级工艺品",
+    "hook": "人本艺术观在生成式 AI 时代的生死辩",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-14",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "善意的谎言，本质上是温柔还是傲慢？",
+    "proStance": "是温柔：在对方无力承受真相时，替他挡下那一刀是深沉的体谅",
+    "conStance": "是傲慢：你擅自替别人剥夺了知情权，并把对方当成了脆弱的巨婴",
+    "hook": "保护欲与尊重权之间的微妙裂痕",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-15",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "以暴制暴，究竟是正义的补充还是文明的倒退？",
+    "proStance": "正义的补充：当规则失灵时，个体反击是弱者最后的尊严防线",
+    "conStance": "文明的倒退：人人自任法官的那一刻，丛林法则就会吞噬所有弱者",
+    "hook": "私力救济与法治秩序的永恒张力",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-16",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "基因编辑若能根除先天抑郁与焦虑，我们应该“出厂屏蔽”负面情绪吗？",
+    "proStance": "应该屏蔽：消除毫无意义的生理折磨，是医学最人道的进步",
+    "conStance": "不该屏蔽：焦虑是敬畏与共情的土壤，删掉阴影的人也会失去深度",
+    "hook": "生物优化 vs 完整人性的红线",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-17",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "“难得糊涂”是高阶智慧，还是对现实的怯懦妥协？",
+    "proStance": "是高阶智慧：看透却不执拗，是留给关系与自我的慈悲余地",
+    "conStance": "是怯懦妥协：用假装糊涂粉饰不公与虚伪，只是逃避冲突的体面借口",
+    "hook": "东方处世哲学 vs 现代求真精神",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-18",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "真话伤人与假话哄人，哪一个对人际关系破坏更大？",
+    "proStance": "真话伤人更大：毫无缓冲的尖锐真相，往往直接把关系推向破裂",
+    "conStance": "假话哄人更大：靠谎言维系的亲密，一旦戳破便是连根拔起的信任崩塌",
+    "hook": "直白之痛 vs 虚伪之毒",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-19",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "如果脑机接口能一键下载全人类知识，大学教育还有必要存在吗？",
+    "proStance": "仍有必要：知识可以灌输，但批判思维、同伴碰撞与人格成长无法下载",
+    "conStance": "不再必要：传统课堂效率将被降维打击，教育应彻底让位给实战项目",
+    "hook": "脑机时代对“学习意义”的彻底重写",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-20",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "当代年轻人越来越爱“发疯文学”，是精神自救还是情绪摆烂？",
+    "proStance": "是精神自救：用荒诞解构高压焦虑，比憋出内伤健康一万倍",
+    "conStance": "是情绪摆烂：把所有现实问题娱乐化发泄，久了会丧失真正解决问题的行动力",
+    "hook": "解压良药 vs 群体麻醉剂",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-21",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "爱一个人，应该更爱他本来的样子，还是督促他成为更好的人？",
+    "proStance": "爱本来的样子：带着改造欲的爱，本质上是爱一个自己幻想出来的模具",
+    "conStance": "督促成为更好：真正深沉的爱，是彼此托举、拒绝一起在舒适区腐烂",
+    "hook": "无条件接纳 vs 共同成长的终极矛盾",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-22",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果全世界明天就会毁灭，你会选择轰轰烈烈放纵，还是平静度过日常？",
+    "proStance": "轰轰烈烈放纵：挣脱一辈子规矩，最后一天只为自己痛快活一次",
+    "conStance": "平静度过日常：和最爱的人吃顿寻常晚饭，才是人类对抗虚无最硬核的温柔",
+    "hook": "末日视角下的终极人生观对决",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-23",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "“知足常乐”在今天是治愈内卷的良药，还是阻挡突破的毒鸡汤？",
+    "proStance": "是良药：在欲望永无止境的时代，敢停下来满意自己才是顶级定力",
+    "conStance": "是毒鸡汤：过早学会自我安慰，往往只是给放弃野心找了个好听的台阶",
+    "hook": "松弛感与上进心的正面硬刚",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-24",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "当具身机器人拥有近乎人类的痛觉反馈，虐待机器人算不算不道德？",
+    "proStance": "算不道德：向高度拟真的痛苦施暴，腐蚀的是施暴者自己的人性与同理心",
+    "conStance": "不算不道德：代码模拟的电信号不是真实痛苦，道德边界不该无限泛化给铁块",
+    "hook": "2026 具身智能伦理深水题",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-25",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "能力越大，是否真的意味着责任越大？",
+    "proStance": "是的：强者享受了社会倾斜的最多资源，理应承担托底公共利益的义务",
+    "conStance": "未必：把额外义务强加给努力变强的人，本质上是对优秀的道德绑架",
+    "hook": "超级英雄台词背后的权利义务之辩",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-26",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "一个绝对不会犯错的 AI 法官，应该取代人类法官吗？",
+    "proStance": "应该取代：彻底根除偏见、情绪波动与腐败，实现真正的法律面前人人平等",
+    "conStance": "绝不该取代：法律不只是冰冷条文，还必须留有对人性脆弱的怜悯与温度",
+    "hook": "绝对公正的算法 vs 有温度的裁量权",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-27",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果能用 10 年寿命换取绝对的财富自由，应该换吗？",
+    "proStance": "应该换：把余下几十年从生存焦虑里彻底解放，质量远比单纯拉长长度重要",
+    "conStance": "不该换：钱能再赚，但生命倒计时少掉的十年里藏着所有不可替代的奇迹",
+    "hook": "时间定价与自由代价的赤裸博弈",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-28",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "毁灭一个人的梦想，比帮他实现一个错的梦想更残忍吗？",
+    "proStance": "毁灭更残忍：掐灭希望的光，会让人连重新出发的勇气都一并失去",
+    "conStance": "帮他实现错梦更残忍：把人送上错误的巅峰，跌落与空虚才是最彻底的摧毁",
+    "hook": "残酷的清醒 vs 温柔的误导",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-29",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "在信息爆炸的时代，人类是变得更聪明了，还是更肤浅了？",
+    "proStance": "更聪明了：普通人一键站上人类知识巅峰，认知平权释放了空前创造力",
+    "conStance": "更肤浅了：15 秒短视频切碎了深度思考，大家把“搜得到”误当成了“真懂了”",
+    "hook": "信息平权 vs 注意力坍塌",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-30",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "“生而为人，我很抱歉”与“来都来了”，哪句更接近人生的真相？",
+    "proStance": "“生而为人，我很抱歉”：直面荒诞与愧疚，才是深度自省者的诚实底色",
+    "conStance": "“来都来了”：看清生活泥泞后依然豁达往前走，才是最高级的英雄主义",
+    "hook": "太宰治式悲观 vs 中国式豁达哲学",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-31",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "如果虚拟元宇宙里的体验比现实更美好，沉溺其中有错吗？",
+    "proStance": "没有错：快乐与意义终究是大脑的神经体验，凭什么给碳基现实发特权证",
+    "conStance": "有错：逃离共同的物理世界，意味着放弃对他人的责任与真实的文明演进",
+    "hook": "体验机悖论在 2026 年的终极拷问",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-32",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "过程比结果更重要，是赢家的谦虚还是输家的安慰？",
+    "proStance": "赢家的洞见：结果只是一瞬间，真正塑造你骨血与回忆的恰恰是沿途风景",
+    "conStance": "输家的安慰：如果结果真的不重要，为什么领奖台永远只留给第一名",
+    "hook": "反鸡汤利刃直刺经典格言",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-33",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "我们应该为了“绝对安全”让渡一部分“个人隐私”吗？",
+    "proStance": "应该让渡：没有安全托底，所谓自由和隐私只是温室里的空中楼阁",
+    "conStance": "绝不该让渡：隐私一旦交出就再也收不回，今天保护你的锁明天就能困住你",
+    "hook": "公共安全与个体边界的铁血攻防",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-34",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "嫉妒究竟是推动进步的引擎，还是腐蚀灵魂的毒药？",
+    "proStance": "进步的引擎：敢承认自己眼红，才看清内心真正渴望的东西并拼命追赶",
+    "conStance": "灵魂的毒药：嫉妒让人盯紧别人的得失，最终既赢不了对手也毁了自己",
+    "hook": "人性暗面的正名与审判",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-35",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "人性本善还是人性本恶，哪一种假设更能建成好社会？",
+    "proStance": "性善假设更好：信任与鼓励激发善意，冷冰冰的提防只会催生互相算计",
+    "conStance": "性恶假设更好：把权力与人性关进制度笼子，才是好人不被欺负的根本保障",
+    "hook": "儒法千年对决的现代制度版",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-36",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "“孤独”是人类必须治愈的病症，还是应该珍视的自由？",
+    "proStance": "应该珍视的自由：在独处中听见真实内心，摆脱无意义的合群内耗",
+    "conStance": "需要治愈的病症：人天生是社会动物，长期孤立正在悄悄瓦解心理与文明连接",
+    "hook": "独处美学 vs 连接本能",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-37",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "如果 AI 代理能替你完成 90% 工作，人类应该推行全民无条件基本收入吗？",
+    "proStance": "应该推行：AI 吃掉了岗位红利，必须靠基本收入托底普通人的尊严与消费",
+    "conStance": "不该推行：脱离劳动直接发钱，只会加剧阶层固化并摧毁普通人的价值锚点",
+    "hook": "AI 生产力爆发后的分配大辩论",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-38",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "历史是由英雄人物书写的，还是由无数普通人推动的？",
+    "proStance": "英雄书写：关键历史岔口上，少数天才的决断直接改写了整个文明轨迹",
+    "conStance": "普通人推动：所谓英雄只是浪尖泡沫，真正决定浪潮方向的是亿万凡人的生存选择",
+    "hook": "史观碰撞：精英叙事 vs 平民史诗",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-39",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "面对不可逆转的遗憾，强迫自己释怀还是允许自己耿耿于怀更诚实？",
+    "proStance": "允许耿耿于怀：痛就承认痛，强行大度是对自己真实伤口的二次施暴",
+    "conStance": "主动选择释怀：放过过去不是背叛伤痛，而是不让昨天的鬼影继续绑架明天",
+    "hook": "自我和解 vs 诚实面对伤口",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-40",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "如果外星高等文明发来信号，地球应该立刻回复吗？",
+    "proStance": "应该回复：打破宇宙级孤独，文明的终极浪漫就是勇敢迈向未知",
+    "conStance": "绝不该回复：在黑暗森林里贸然暴露坐标，无异于替全人类签下豪赌契约",
+    "hook": "三体黑暗森林 vs 星际浪漫主义",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-41",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "“懂事”是夸奖一个人成熟，还是隐蔽地要求他委屈自己？",
+    "proStance": "隐蔽要求委屈：大人们口中的懂事，往往意味着你最安静、最不添麻烦、最先让步",
+    "conStance": "真心夸奖成熟：能看见他人难处并克制任性，本来就是最难得的同理心与修养",
+    "hook": "东亚成长痛点与高情商修养之辩",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-42",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "没有结果的努力，究竟值不值得歌颂？",
+    "proStance": "值得歌颂：明知不可为而为之的孤勇，才是人类对抗平庸最滚烫的火种",
+    "conStance": "不该盲目歌颂：把无效苦劳浪漫化，只会掩盖方向错误与结构性剥削",
+    "hook": "悲情英雄主义 vs 清醒务实主义",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-43",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "记忆上传云端实现“意识永生”后，云端里的那个还是“你”吗？",
+    "proStance": "就是你：意识的本质是信息结构与记忆连续性，换个硬件载体你依然是你",
+    "conStance": "不是你：那只是一个完美模仿你的副本，肉身消逝时原本的你已经彻底死了",
+    "hook": "忒修斯之船终极赛博版",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-44",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "相比“被误解”，“被彻底看穿”是不是更可怕？",
+    "proStance": "被看穿更可怕：每个人心里都有见不得光的怯懦，彻底透明等于剥光尊严",
+    "conStance": "被误解更可怕：孤独的极致不是无人靠近，而是你拼命解释对方却只看偏见",
+    "hook": "心理边界与被理解渴望的深水交锋",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-45",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "真正的宽容，应该允许“不宽容的言论”存在吗？",
+    "proStance": "应该允许：言论自由的试金石，恰恰在于保护那些让你刺耳厌恶的声音",
+    "conStance": "绝不该允许：如果容忍反宽容者坐大，最终所有宽容本身都会被他们连根消灭",
+    "hook": "波普尔“宽容悖论”巅峰对决",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-46",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "成年人的世界里，“利弊”真的应该排在“对错”前面吗？",
+    "proStance": "应该排在前面：连生存和现实后果都兜不住的“正确”，往往只是幼稚的任性",
+    "conStance": "绝不该排在前面：如果全社会只算利弊不算是非，那每个人都活在随时被出卖的恐惧里",
+    "hook": "成熟现实主义 vs 理想主义脊梁",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-47",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "“共情能力太强”对普通人来说是天赋，还是诅咒？",
+    "proStance": "是天赋：让你拥有直抵人心的洞察力与连接力，活出比别人厚重十倍的人生",
+    "conStance": "是诅咒：别人的烂摊子全往自己心里扛，情绪过载只会把自己先耗干",
+    "hook": "高敏感人群的宿命大辩论",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "phi-48",
+    "category": "philosophy",
+    "sourceTag": "经典辩题",
+    "title": "如果能抹除全人类的“攀比心”，世界会变得更好还是陷入停滞？",
+    "proStance": "变得更好：焦虑、内卷与炫耀消费瞬间蒸发，人终于能按真实需求生活",
+    "conStance": "陷入停滞：竞争与不甘是科技艺术爆发的暗流，彻底佛系会让文明失去锐气",
+    "hook": "欲望动力 vs 心灵安宁",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "phi-49",
+    "category": "philosophy",
+    "sourceTag": "2026前沿",
+    "title": "超级 AI 出现后，人类最该害怕的是“AI 毁灭人类”，还是“人类彻底失去存在感”？",
+    "proStance": "更怕失去存在感：比肉体消亡更绝望的，是发现一切思考与创造都不再需要你",
+    "conStance": "更怕生存威胁：活着才有资格谈意义，一旦失控连焦虑存在感的机会都没了",
+    "hook": "2026 终极 AI 危机视角碰撞",
+    "recommendedTheme": "parliament"
+  },
+  {
+    "id": "phi-50",
+    "category": "philosophy",
+    "sourceTag": "新国辩",
+    "title": "你愿意活在一个“绝对没有痛苦，但也没有惊喜”的完美世界里吗？",
+    "proStance": "愿意：远离疾病、背叛与失去，平稳安宁本身就是人类梦寐以求的乌托邦",
+    "conStance": "绝不愿意：没有泪水衬托的平静只是一潭死水，我宁愿带伤拥抱滚烫的意外",
+    "hook": "新国辩殿堂级终极命题",
+    "recommendedTheme": "parliament"
+  },
+
+  {
+    "id": "life-01",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "伴侣的手机到底该不该看？",
+    "proStance": "可以看：亲密关系里没有绝对黑箱，坦荡比隐私更让人安心",
+    "conStance": "不该看：你翻手机的那一刻，信任就已经死在猜忌里了",
+    "hook": "亲密关系第一修罗场：隐私边界 vs 安全感",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-02",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "35 岁突然被裁员，该不该先瞒着父母和伴侣？",
+    "proStance": "应该先瞒着：自己扛过过渡期，别让全家陷入无谓恐慌",
+    "conStance": "不该瞒着：家人是并肩抗风险的战友，独自硬撑才是最大隐患",
+    "hook": "成年人的体面到底值多少钱",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-03",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "和平分手的前任发来婚礼请柬，该去还是不该去？",
+    "proStance": "大方去：真正放下的人，才敢体面地给青春画上句号",
+    "conStance": "别去添堵：体面的最高境界，是互不打扰、各自退场",
+    "hook": "体面人还是大冤种？",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-04",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "上班“带薪摸鱼”是反抗职场异化的正义，还是不敬业的摆烂？",
+    "proStance": "是反抗异化：干完本职工作的喘息，是对无效加班最温和的夺权",
+    "conStance": "是不敬业：拿工资就该交付价值，长期摸鱼最后废掉的其实是自己的竞争力",
+    "hook": "打工人精神图腾 vs 职业底线",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-05",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "在职场里，把同事当真朋友是不是太天真了？",
+    "proStance": "确实太天真：利益绑定随时会反转，保持专业边界才不受内伤",
+    "conStance": "并不天真：人生三分之一时间在工位上，遇到同频的人凭什么自我设防",
+    "hook": "工位友情保质期大讨论",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-06",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "朋友聊天总用“已读不回”或“表情包敷衍”，该直接拉黑淡出吗？",
+    "proStance": "该淡出：连好好回句话都懒得给，说明你根本不在对方的优先级里",
+    "conStance": "别太玻璃心：成年人都累成狗了，不秒回不代表不在乎你",
+    "hook": "当代微信社交礼仪大审判",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-07",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "结婚一定要门当户对吗？",
+    "proStance": "一定要：消费观、三观与家庭托底匹配，婚姻才能少掉 80% 鸡飞狗跳",
+    "conStance": "不必强求：把爱情简化成资产并购，错过了灵魂契合才是一辈子的遗憾",
+    "hook": "婚恋现实派 vs 浪漫真爱派",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-08",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "“情绪价值”被挂在嘴边，是关系进化了还是把爱做成了服务业？",
+    "proStance": "关系进化了：大家终于敢直白要求被看见、被温柔对待，不再凑合忍耐",
+    "conStance": "沦为服务业：动辄给伴侣打分考核情绪价值，爱就变成了随时解约的甲方乙方",
+    "hook": "2026 亲密关系最高频热词拆解",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-09",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "朋友借钱不还但天天在朋友圈晒旅游，该当面撕破脸催债吗？",
+    "proStance": "直接催债：对方都没把你当朋友了，凭什么让你替老赖维护体面",
+    "conStance": "先给台阶：当面撕破脸往往钱没要回还结仇，委婉施压拿回钱才是目的",
+    "hook": "借钱见人品，催债见段位",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-10",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "下班后老板在微信群 @所有人，该立刻秒回还是装死到明天？",
+    "proStance": "装死到明天：你今天秒回一次，以后整个周末就都默认属于公司了",
+    "conStance": "看情况回一句：花 10 秒报个平安稳住局面，比硬刚丢掉晋升机会划算多了",
+    "hook": "下班失联权保卫战",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-11",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "高薪但不喜欢的工作，和低薪但热爱的工作，该选哪一个？",
+    "proStance": "选高薪不喜欢：先用高薪买来尊严和退路，下班后有的是钱养活热爱",
+    "conStance": "选低薪但热爱：每天在厌恶里熬 8 小时，赚的钱全拿去治精神内耗了",
+    "hook": "打工人永恒灵魂二选一",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-12",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "AI 写的情书和道歉信，发现后应该直接分手吗？",
+    "proStance": "应该分手：连表达爱和认错都要外包给算法，这段关系早就只剩敷衍",
+    "conStance": "不必上纲上线：有些人就是嘴笨怕说错话，借工具把真心表达好有什么错",
+    "hook": "2026 恋爱新雷区：AI 代写真心算不算作弊",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-13",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "好朋友谈了一个公认的“渣男/渣女”，该拼命劝分还是闭嘴尊重？",
+    "proStance": "拼命劝分：眼睁睁看着朋友跳火坑还不拉一把，那才叫塑料友情",
+    "conStance": "点到为止：恋爱脑上头时越劝越叛逆，最后他俩和好了里外不是人的是你",
+    "hook": "闺蜜兄弟劝分翻车现场",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-14",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "为了省房租和通勤，毕业后“全职啃老/回家住”丢人吗？",
+    "proStance": "一点不丢人：在大环境承压时抱团降低生活成本，是极其清醒的家庭策略",
+    "conStance": "长期看有隐患：省了房租却丢了独立决策空间，不知不觉又变回听话小孩",
+    "hook": "省钱现实 vs 独立尊严",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-15",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "旅游特种兵日行三万步，还是酒店躺平叫外卖，哪个才是真放假？",
+    "proStance": "特种兵才值回票价：请假花大钱出门，不把精华看遍不如在家躺着",
+    "conStance": "躺平才是真放假：平时上班够累了，旅游还要打卡赶场简直是花钱找罪受",
+    "hook": "假期出行撕逼头号导火索",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-16",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "婚后应该把工资全部上交由一方管，还是各自管钱 AA 制？",
+    "proStance": "共同管理更稳：财权合一才有利益共同体感，避免遇事互相算计",
+    "conStance": "各自管钱更好：留足体面支配权，给父母买礼、给自己花钱都不用伸手审批",
+    "hook": "家庭财政权终极攻防",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-17",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "“搭子文化”盛行（饭搭子/旅游搭子），是社交更轻松了还是人情变冷漠了？",
+    "proStance": "更轻松了：精准满足需求、不越界不内耗，是成年人最高效的轻量连接",
+    "conStance": "变冷漠了：把人拆解成功能零件，一旦没用就立刻换人，最后连个交心朋友都没了",
+    "hook": "2026 轻量社交是解药还是孤独温床",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-18",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "朋友圈设置“仅三天可见”，是保护隐私还是拒人千里？",
+    "proStance": "保护隐私：朋友圈早就成了职场大杂烩，不让陌生人考古是最基本的安全感",
+    "conStance": "拒人千里：连了解你过去的一扇小窗都关死，新朋友根本无从靠近",
+    "hook": "微信朋友圈社交潜规则",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-19",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "情侣吵架时，应该立刻当场讲清楚，还是各自冷静一晚再谈？",
+    "proStance": "当场讲清楚：隔夜仇最伤感情，冷战一宿脑补出来的全是分手戏码",
+    "conStance": "冷静一晚再谈：情绪上头时说出的全是刀子，先闭嘴才能保住彼此体面",
+    "hook": "吵架沟通派 vs 冷静止损派",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-20",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "年轻人热衷买“谷子”、盲盒和玄学手串，是智商税还是高性价比情绪药？",
+    "proStance": "高性价比情绪药：花几十块买来一下午多巴胺，比看心理医生划算多了",
+    "conStance": "精准智商税：商家把焦虑和孤独包装成塑料溢价，买完空虚感只会加倍反扑",
+    "hook": "2026 情绪消费大起底",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-21",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "过年回家被亲戚疯狂催婚问工资，该微笑敷衍还是直接怼回去？",
+    "proStance": "直接怼回去：你不亮出刺，每年饭桌上的道德审讯就会变本加厉",
+    "conStance": "微笑敷衍更聪明：一年就见一次面，打个哈哈翻篇，何必把父母夹在中间难做",
+    "hook": "春节饭桌生存法则",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-22",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "伴侣发自拍不好看，你应该实话实说还是闭眼狂夸？",
+    "proStance": "闭眼狂夸：人家要的是你的偏爱和开心，不是让你当摄影评委挑刺",
+    "conStance": "诚实给建议：真正对你好才提醒你换张更好看的发，一味尬吹反而显得敷衍",
+    "hook": "求生欲与真诚度的极限拉扯",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-23",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "“断亲”成为趋势：不联系那些只有血缘没感情的亲戚，算自私吗？",
+    "proStance": "不算自私：维系一段只剩攀比和说教的关系，才是对自己人生的消耗",
+    "conStance": "有点可惜：亲戚网络平时看着烦，但家里真遇到大病急难时往往是最先伸手的人",
+    "hook": "血缘惯性 vs 个体边界感",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-24",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "高铁上遇到熊孩子大喊大叫家长不管，应该直接硬刚还是忍一忍算了？",
+    "proStance": "必须硬刚：好人一味忍让，只会让没素质的人觉得公共空间全归他家",
+    "conStance": "找乘务员处理：直接硬刚容易升级成肢体冲突，保护自己安全比出气重要",
+    "hook": "公共空间维权边界",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-25",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "恋爱里，是“我爱你”更重要，还是“我懂你”更重要？",
+    "proStance": "“我懂你”更重要：不懂你的爱往往变成沉重控制，灵魂共振才走得长远",
+    "conStance": "“我爱你”更重要：懂你的人很多，但愿意为你偏心、兜底和妥协的只有爱你的人",
+    "hook": "灵魂共鸣 vs 坚定偏爱",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-26",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "每天靠“冰美式续命 + 熬夜刷手机报复性自由”，年轻人是在透支还是自救？",
+    "proStance": "是在自救：白天全给了老板和生活，只有凌晨那两小时才真正属于自己",
+    "conStance": "纯粹是透支：拿明天更差的精力去换短暂爽感，陷入越累越想熬的恶性死循环",
+    "hook": "熬夜党 vs 养生党的凌晨攻防",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-27",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "同事总把不属于你的杂活甩给你，该当场拒绝还是先接下再汇报？",
+    "proStance": "当场清晰拒绝：职场老好人只会被当软柿子捏，边界感必须第一天立住",
+    "conStance": "巧借老板挡箭：别直接和同事撕破脸，把优先级抛给领导裁定既不吃亏又不背锅",
+    "hook": "职场反甩锅实战教学",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-28",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "如果好朋友结婚请你当伴郎/伴娘，但你要自费几千块机酒，该去吗？",
+    "proStance": "咬牙也去：人生大事就一次，铁哥们/闺蜜最需要撑场面时算钱就太凉薄了",
+    "conStance": "量力婉拒：真朋友会体谅你的钱包，把高昂成本全甩给伴郎伴娘本就不够体面",
+    "hook": "友情重量与钱包厚度的现实对撞",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-29",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "发微信语音超过 50 秒，算不算一种当代社交霸凌？",
+    "proStance": "绝对算：你省了 10 秒打字，逼着对方在地铁和工位上尴尬听满一分钟",
+    "conStance": "别太苛刻：开车、走路或情绪激动时打字太慢，微信本来就有语音转文字功能",
+    "hook": "打字党 vs 长语音党的世纪仇恨",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-30",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "裸辞去大理/海边 Gap 一年，是重启人生还是逃避现实？",
+    "proStance": "是重启人生：在彻底崩掉前按下暂停键，换回来的清醒比多赚一年死工资珍贵",
+    "conStance": "往往是逃避：海风吹不走简历空窗期，钱花光回来时原本的难题一个没少",
+    "hook": "Gap Year 浪漫滤镜大拆解",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-31",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "爸妈总在家庭群里转发养生谣言，该较真辟谣还是笑笑点赞？",
+    "proStance": "必须较真辟谣：不及时拦住，明天他们就可能被骗去买几万块的保健神药",
+    "conStance": "先接住情绪：他们转发只是想找你搭话，冷冰冰甩辟谣链接只会把父母越推越远",
+    "hook": "家庭群里的科普与孝顺难题",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-32",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "聚餐时有人全程低头玩手机不说话，下次聚会还要不要叫他？",
+    "proStance": "别叫了：出门吃饭图的就是热络互动，来了个隐形人反而让大家浑身别扭",
+    "conStance": "照样可以叫：有些社恐朋友能出门见你已经是最大诚意，安静待着也是一种陪伴",
+    "hook": "聚会低头族该不该被踢出局",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-33",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "餐厅强行只支持扫码点单且必须关注公众号，消费者该扭头就走吗？",
+    "proStance": "扭头就走：连基本选择权和隐私都不尊重的店，惯着它们只会让服务越来越差",
+    "conStance": "没必要较劲：出来吃顿饭图个开心，扫完点单取关就行，别为这点事气坏自己",
+    "hook": "扫码点单刺客大吐槽",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-34",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "异地恋里，觉得特别孤单时该立刻告诉对方，还是自己偷偷消化？",
+    "proStance": "立刻告诉对方：思念和脆弱都不敢分享，那异地恋就真变成单机游戏了",
+    "conStance": "先消化大半：隔着屏幕对方也飞不过来，天天倒苦水只会把彼此都拖进无力感",
+    "hook": "异地恋最扎心的沟通悖论",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-35",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "养宠物花大钱做精洗、吃进口鲜粮，是爱动物还是过度消费主义？",
+    "proStance": "是真挚的爱：毛孩子是家人，在自己经济能力内给它最好的关照天经地义",
+    "conStance": "消费主义陷阱：很多天价宠物项目是给主人的焦虑买单，宠物根本不在乎",
+    "hook": "2026 精致养宠消费观交锋",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-36",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "合租室友总是不洗公共区域的碗，该直接群里点名还是贴委婉字条？",
+    "proStance": "直接点名立规矩：对装糊涂的人越委婉，他越觉得反正你会帮他收拾",
+    "conStance": "私聊给面子：抬头不见低头见，一上来群里挂人容易把小矛盾逼成合租大战",
+    "hook": "合租修罗场第一高频槽点",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-37",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "年轻时应该拼命攒钱买房买安全感，还是趁年轻先拿去环游世界？",
+    "proStance": "先攒安全感：手里的存款是拒绝烂工作、烂关系的底气，底盘稳了随时能看世界",
+    "conStance": "趁年轻看世界：25 岁眼里的星辰大海，50 岁腰酸背痛时花十倍钱也买不回心境",
+    "hook": "攒钱安全感 vs 体验主义青春",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-38",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "越来越多人把心事只跟 AI 倾诉而不跟朋友说，这是好事还是坏事？",
+    "proStance": "是好事：AI 24 小时秒回、不评判、不泄密，接住了太多朋友接不住的深夜崩溃",
+    "conStance": "是坏事：习惯了永远顺从你的 AI，你会越来越受不了真实朋友的磨合与顶嘴",
+    "hook": "2026 AI 树洞替代闺蜜现象大辩论",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-39",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "公司团建占用周末时间，应该找借口请假不去，还是硬着头皮合群？",
+    "proStance": "果断请假不去：周末不发加班费的团建就是白嫖私人时间，去了也是陪笑演戏",
+    "conStance": "挑重点去露脸：职场不止看干活也看人情，偶尔去混个脸熟省掉未来无数沟通成本",
+    "hook": "打工人最痛恨的周末团建",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-40",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "发现伴侣还偷偷留着前任送的贵重礼物，应该要求扔掉吗？",
+    "proStance": "应该处理掉：留着旧人的念想每天晃眼，是对现任最直接的膈应和不尊重",
+    "conStance": "没必要扔：贵重物品早已只是实用物件，强迫抹杀过去反而显得不够自信",
+    "hook": "前任遗物处理权之争",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-41",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "“松弛感”被吹爆的今天，普通人硬装松弛是不是一种新型内卷？",
+    "proStance": "是新型内卷：真松弛背后往往是兜底资源，普通人连“不焦虑”都要焦虑着去演",
+    "conStance": "是正向提醒：松弛不是摆烂，而是提醒自己别把每一件小事都当成生死大考",
+    "hook": "反松弛焦虑现场拆解",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-42",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "去网红餐厅排队两小时吃一顿饭，值不值得？",
+    "proStance": "值得：排的不只是那口菜，还有和朋友聊天期待的仪式感与社交打卡快乐",
+    "conStance": "完全不值：两小时生命拿去给营销号和饥饿营销当免费群演，吃进去满嘴都是怨气",
+    "hook": "网红店排队玄学",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-43",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "两个人在一起久了变成“亲情”，是爱情升华了还是爱情死了？",
+    "proStance": "是升华了：多巴胺终会退潮，能把彼此变成风雨同舟的家人，才是爱情最高段位",
+    "conStance": "是爱情死了：拿“亲情”当借口放弃心动、浪漫与用心，只剩搭伙过日子的麻木",
+    "hook": "长跑情侣最怕直面的灵魂拷问",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-44",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "看电影、看剧全程开 2 倍速和看解说，算不算毁掉了作品本身？",
+    "proStance": "确实毁了：导演精心铺垫的留白与呼吸感全被碾碎，只剩干巴巴的情节摘要",
+    "conStance": "没毛病：现在注水烂剧太多，观众用倍速投票是替自己的宝贵时间维权",
+    "hook": "2 倍速追剧党 vs 原速沉浸党",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-45",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "相亲第一次见面，AA 制好还是男方/主动方全买单更体面？",
+    "proStance": "AA 制最好：彼此还不熟，互不相欠才最轻松，不想继续也没心理负担",
+    "conStance": "主动方买单更大方：一顿饭钱不多，大方请客展现诚意，有好感下次自然你来我往",
+    "hook": "相亲第一顿饭买单难题",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-46",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "职场晋升机会只有一个，你会和最好的朋友正面竞争吗？",
+    "proStance": "堂堂正正竞争：全力以赴才是对对手和朋友的最大尊重，让贤反而是居高临下的施舍",
+    "conStance": "会慎重权衡：利益一旦正面相撞很难不留心结，如果友情更珍贵我会主动避开锋芒",
+    "hook": "前途与友情的硬核选择题",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-47",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "用“MBTI 人格标签”快速筛朋友和对象，是高效还是新式刻板印象？",
+    "proStance": "很高效：四字母瞬间对齐沟通偏好和能量方式，少走 80% 踩雷弯路",
+    "conStance": "刻板印象：活生生的人被塞进 16 个格子里，动不动拿“我是 P 人”当不守时的借口",
+    "hook": "MBTI 社交通行证的功与过",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-48",
+    "category": "life",
+    "sourceTag": "生活热搜",
+    "title": "给外卖小哥、网约车司机差评前，应该先体谅对方不容易而算了吗？",
+    "proStance": "轻微失误就放过：平台算法已经把他们逼到极限，一个差评可能直接扣掉半天辛苦钱",
+    "conStance": "严重问题必须打：合理差评是消费者唯一反馈权，无底线纵容最后受损的是守规矩的大多数",
+    "hook": "底层共情 vs 消费维权底线",
+    "recommendedTheme": "studio"
+  },
+  {
+    "id": "life-49",
+    "category": "life",
+    "sourceTag": "奇葩说",
+    "title": "如果能重新选择，你会更想回到 18 岁，还是快进到 35 岁？",
+    "proStance": "回到 18 岁：哪怕兜里没钱，浑身用不完的莽撞和无限可能千金难买",
+    "conStance": "快进到 35 岁：跳过迷茫和穷酸的内耗期，直接拥有清醒、阅历与掌控感",
+    "hook": "青春试错 vs 成熟掌控",
+    "recommendedTheme": "roundtable"
+  },
+  {
+    "id": "life-50",
+    "category": "life",
+    "sourceTag": "2026热梗",
+    "title": "“爱你老己”式悦己消费盛行，年轻人是活明白了还是更孤独了？",
+    "proStance": "活明白了：不再把幸福寄托在别人脸色上，先把自己照顾好才是人生主线",
+    "conStance": "藏着更深的孤独：因为对亲密关系和社会托底失望，才只能退回“自己哄自己”的壳里",
+    "hook": "2026 悦己热潮背后的真实底色",
+    "recommendedTheme": "roundtable"
+  }
+]

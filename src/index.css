@@ -1,0 +1,278 @@
+@import "tailwindcss";
+
+/* =========================================================
+   《跑票！》Swing! — 3 Architectural Venue Design Systems
+   1. studio     : 70s Retro Cinema Broadcast Studio
+   2. roundtable : Swiss Gallery White + Matte Terracotta Ring
+   3. parliament : Dark Mahogany Grand Council + Golden Beam
+   ========================================================= */
+
+:root,
+[data-theme="studio"] {
+  --bg-page: #111317;
+  --bg-surface: rgba(21, 24, 30, 0.82);
+  --bg-surface-2: rgba(31, 36, 45, 0.78);
+  --bg-elevated: rgba(42, 48, 60, 0.9);
+  --text-primary: #f6efe2;
+  --text-secondary: #c5beb1;
+  --text-muted: #8a8780;
+
+  /* Filmic retro vermilion & vintage broadcast cobalt */
+  --pro-color: #e25b34;
+  --pro-soft: rgba(226, 91, 52, 0.16);
+  --pro-border: rgba(226, 91, 52, 0.52);
+
+  --con-color: #3a7cc6;
+  --con-soft: rgba(58, 124, 198, 0.17);
+  --con-border: rgba(58, 124, 198, 0.52);
+
+  --studio-green: #2d8659;
+  --accent-gold: #ebb244;
+  --accent-gold-soft: rgba(235, 178, 68, 0.16);
+
+  --border-color: rgba(246, 239, 226, 0.13);
+  --border-width: 1px;
+  --radius-card: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-btn: 0 8px 22px rgba(226, 91, 52, 0.28);
+
+  --font-display: 'Space Grotesk', 'Noto Sans SC', system-ui, sans-serif;
+  --font-body: 'Noto Sans SC', system-ui, sans-serif;
+  --impact-skew: -3deg;
+}
+
+[data-theme="roundtable"] {
+  --bg-page: #f7f6f2;
+  --bg-surface: rgba(255, 255, 255, 0.86);
+  --bg-surface-2: rgba(247, 245, 240, 0.88);
+  --bg-elevated: #eceae3;
+  --text-primary: #171717;
+  --text-secondary: #52504c;
+  --text-muted: #8a867e;
+
+  /* Gallery matte terracotta & Bauhaus molded cobalt */
+  --pro-color: #c64739;
+  --pro-soft: rgba(198, 71, 57, 0.1);
+  --pro-border: rgba(198, 71, 57, 0.4);
+
+  --con-color: #2f6fc0;
+  --con-soft: rgba(47, 111, 192, 0.1);
+  --con-border: rgba(47, 111, 192, 0.4);
+
+  --accent-gold: #c98c24;
+  --accent-gold-soft: rgba(201, 140, 36, 0.14);
+
+  --border-color: rgba(23, 23, 23, 0.09);
+  --border-width: 1px;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+  --shadow-card: 0 18px 46px rgba(24, 20, 16, 0.07), 0 2px 6px rgba(24, 20, 16, 0.03);
+  --shadow-btn: 0 10px 24px rgba(198, 71, 57, 0.22);
+
+  --font-display: 'Space Grotesk', 'Noto Sans SC', system-ui, sans-serif;
+  --font-body: 'Noto Sans SC', system-ui, sans-serif;
+  --impact-skew: 0deg;
+}
+
+[data-theme="parliament"] {
+  --bg-page: #0c0806;
+  --bg-surface: rgba(22, 14, 10, 0.82);
+  --bg-surface-2: rgba(34, 22, 16, 0.8);
+  --bg-elevated: rgba(46, 30, 21, 0.92);
+  --text-primary: #f4ebd9;
+  --text-secondary: #c4b59e;
+  --text-muted: #8b7a64;
+
+  /* Mahogany crimson, steel slate & antique brass */
+  --pro-color: #bc453c;
+  --pro-soft: rgba(188, 69, 60, 0.18);
+  --pro-border: rgba(188, 69, 60, 0.56);
+
+  --con-color: #4f7798;
+  --con-soft: rgba(79, 119, 152, 0.19);
+  --con-border: rgba(79, 119, 152, 0.56);
+
+  --accent-gold: #d6b16c;
+  --accent-gold-soft: rgba(214, 177, 108, 0.16);
+
+  --border-color: rgba(214, 177, 108, 0.26);
+  --border-width: 1px;
+  --radius-card: 8px;
+  --radius-pill: 6px;
+  --shadow-card: 0 22px 54px rgba(0, 0, 0, 0.62);
+  --shadow-btn: 0 8px 24px rgba(214, 177, 108, 0.24);
+
+  --font-display: 'Noto Serif SC', Georgia, serif;
+  --font-body: 'Noto Sans SC', system-ui, sans-serif;
+  --impact-skew: 0deg;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* =========================================================
+   Subtle Full-Page Ambient Lighting per Venue
+   ========================================================= */
+
+[data-theme="studio"] .arena-backdrop {
+  background-image:
+    radial-gradient(ellipse 60% 34% at 50% 0%, rgba(255, 240, 210, 0.1), transparent 72%),
+    radial-gradient(circle at 12% 75%, rgba(226, 91, 52, 0.08), transparent 40%),
+    radial-gradient(circle at 88% 75%, rgba(45, 134, 89, 0.09), transparent 40%),
+    linear-gradient(180deg, #13161b 0%, #0d0f13 100%);
+}
+
+[data-theme="roundtable"] .arena-backdrop {
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% 25%, #ffffff 0%, #f6f5f1 62%, #eceae3 100%);
+}
+
+[data-theme="parliament"] .arena-backdrop {
+  background-image:
+    radial-gradient(ellipse 40% 44% at 50% 0%, rgba(242, 214, 160, 0.22), rgba(214, 177, 108, 0.06) 52%, transparent 78%),
+    linear-gradient(180deg, #150e0a 0%, #0c0806 58%, #160e0a 100%);
+}
+
+/* =========================================================
+   Shared Frosted Architectural Primitives
+   ========================================================= */
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.arena-card {
+  background-color: var(--bg-surface);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, box-shadow 0.24s ease, border-color 0.22s ease, background-color 0.25s ease;
+}
+
+.arena-card-subtle {
+  background-color: var(--bg-surface-2);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-card);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.arena-btn {
+  border-radius: var(--radius-pill);
+  border: var(--border-width) solid var(--border-color);
+  transition: transform 0.14s ease, box-shadow 0.16s ease, filter 0.14s ease, background-color 0.18s ease;
+}
+
+.arena-btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.studio-color-bars {
+  background: linear-gradient(
+    90deg,
+    #ece6d8 0% 14.2%,
+    #ebb244 14.2% 28.4%,
+    #4baab5 28.4% 42.6%,
+    #2d8659 42.6% 56.8%,
+    #8e5499 56.8% 71%,
+    #e25b34 71% 85.2%,
+    #3a7cc6 85.2% 100%
+  );
+}
+
+/* Animations */
+@keyframes crackShake {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  15% { transform: translateX(-6px) rotate(-1.2deg); }
+  30% { transform: translateX(6px) rotate(1.2deg); }
+  45% { transform: translateX(-5px) rotate(-0.8deg); }
+  60% { transform: translateX(5px) rotate(0.8deg); }
+  75% { transform: translateX(-2px) rotate(-0.4deg); }
+}
+
+.animate-crack {
+  animation: crackShake 0.48s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes impactSlam {
+  0% {
+    opacity: 0;
+    transform: scale(1.45) skewX(var(--impact-skew));
+  }
+  18% {
+    opacity: 1;
+    transform: scale(0.98) skewX(var(--impact-skew));
+  }
+  82% {
+    opacity: 1;
+    transform: scale(1) skewX(var(--impact-skew));
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.96) translateY(-10px) skewX(var(--impact-skew));
+  }
+}
+
+.animate-impact-slam {
+  animation: impactSlam 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.38); }
+}
+
+.seat-flipped {
+  animation: pulseDot 0.45s ease-out;
+}
+
+@keyframes micWave {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.mic-bar-1 { animation: micWave 0.55s ease-in-out infinite; }
+.mic-bar-2 { animation: micWave 0.42s ease-in-out 0.12s infinite; }
+.mic-bar-3 { animation: micWave 0.6s ease-in-out 0.24s infinite; }
+
+@keyframes cardPopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-pop {
+  animation: cardPopIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.32);
+  border-radius: 999px;
+}

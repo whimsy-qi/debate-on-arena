@@ -1,0 +1,58 @@
+import type { TopicItem } from '../types/debate';
+
+export const PRESET_TOPICS: TopicItem[] = [
+  {
+    id: 'memory-erase',
+    title: '如果有一键消除一段痛苦记忆的按钮，应该按下去吗？',
+    proStance: '应该按下：人有权从创伤中解脱，轻装走向未来',
+    conStance: '不该按下：痛觉是人格的锚点，删掉痛苦也删掉了真实的自己',
+    category: 'philosophy',
+    hook: '新国辩经典思辨局 · 自由与自我的终极拷问',
+    recommendedTheme: 'parliament',
+  },
+  {
+    id: 'ai-partner',
+    title: '如果 AI 伴侣能提供 100% 情绪价值，人类还需要真实恋爱吗？',
+    proStance: '不再必需：安全且不内耗的爱，本就是一种更高级的幸福',
+    conStance: '依然必需：没有摩擦与失去风险的回应，只是高级自我投射',
+    category: 'philosophy',
+    hook: '科技伦理焦点 · 当完美算法撞上不完美的真心',
+    recommendedTheme: 'studio',
+  },
+  {
+    id: 'partner-phone',
+    title: '伴侣的手机到底该不该看？',
+    proStance: '可以看：亲密关系里没有绝对黑箱，坦荡比隐私更重要',
+    conStance: '不该看：翻手机的那一刻，信任就已经死在猜忌里了',
+    category: 'life',
+    hook: '生活圆桌必炸题 · 隐私边界 vs 安全感',
+    recommendedTheme: 'roundtable',
+  },
+  {
+    id: 'layoff-hide',
+    title: '35 岁突然被裁员，该不该先瞒着父母和伴侣？',
+    proStance: '应该先瞒着：自己扛过过渡期，别让全家陷入无谓恐慌',
+    conStance: '不该瞒着：家人是并肩抗风险的战友，独自硬撑才是最大隐患',
+    category: 'life',
+    hook: '职场与家庭修罗场 · 成年人的体面到底值多少钱',
+    recommendedTheme: 'studio',
+  },
+  {
+    id: 'ex-wedding',
+    title: '和平分手的前任发来婚礼请柬，该去还是不该去？',
+    proStance: '大方去：真正放下的人，才敢体面地给青春画上句号',
+    conStance: '别去添堵：体面的最高境界，是互不打扰、各自退场',
+    category: 'life',
+    hook: '圆桌热聊局 · 体面人还是大冤种？',
+    recommendedTheme: 'roundtable',
+  },
+  {
+    id: 'white-lie-score',
+    title: '社会应该给每个人的“道德信用”公开打分吗？',
+    proStance: '应该打分：让善意有回报、让作恶有实打实的代价',
+    conStance: '绝不该打分：当美德变成刷分表演，社会将沦为虚伪监狱',
+    category: 'philosophy',
+    hook: '深水思辨局 · 秩序效率 vs 人性自由',
+    recommendedTheme: 'parliament',
+  },
+];
